@@ -8,5 +8,5 @@ Open config.json and adjust the settings as needed:
 multiInstance: Enables running multiple Roblox instances.
 launchOptions: Customize game settings like graphics and fullscreen mode.
 uiSettings: Change the theme and other UI preferences.
-## ## Step 4: Launch the Mod
+## Step 4: Launch the Mod
 Open the index.html file in your browser or run main.js to start the mod. This will load your custom configurations.
